@@ -1,0 +1,29 @@
+{
+  "name": "docx-view-engine",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/core/index.ts",
+    "./react": "./src/react/index.ts"
+  },
+  "files": ["src"],
+  "sideEffects": ["**/*.css"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/engine.test.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.8.0"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "react": "^19",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
